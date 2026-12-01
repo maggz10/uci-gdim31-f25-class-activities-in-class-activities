@@ -48,6 +48,11 @@ https://docs.google.com/document/d/1R4EA6nM4H4N9eVCOL5yd7b_DKLYYtCJnHjEnYstXoxs/
 
 In today's class, I did the drawing and basic planning of my final. I forked the 2d example and started on the environment.
 
+### W10
+https://docs.google.com/document/d/1R4EA6nM4H4N9eVCOL5yd7b_DKLYYtCJnHjEnYstXoxs/edit?tab=t.0
+
+In today's class, I added more to the backgrounds and put more items. I also coded on the explosion effects for the items.
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
